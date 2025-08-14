@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale-1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: rgb(158, 172, 121);
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            color: #194047;
+            text-align: center;
+        }
+        p {
+            color: rgb(35, 63, 52);
+            line-height: 1.5;
+            margin: 20px;
+        }
+        div {
+            color: rgb(93, 138, 132);
+        }
+        #div1 {
+            font-size: large;
+        }
+        #div2 {
+            font-size: medium;
+            font-weight: bold;
+        }
+        #span1 {
+            font-style: italic;
+        }
+        #span2 {
+            text-decoration: underline;
+        }
+        .top-link{
+            color: #1a312e;
+            text-decoration: none;
+        }
+        .menu-link{
+            color: rgb(54, 38, 19);
+            text-decoration: none;
+        }
+        .class1,.class2{
+            font-weight: bold;
+        }
+        .class1{
+         color: #553f1d;  
+        }
+    </style>
+</head>
+<body>
+    <h1 id ="hWelcome" class="title">welcome to full stack web Development</h1> 
+    <p>
+        This is a simple HTML document styled with CSS The background color is light gray ,the heading is center 
+        <div id = "div1" style="color: #553f1d;">
+            This is a nessted paragraph inside adiv.
+            <span id ="span1">
+                This is a span inside the the nested paragraph
+            </span>
+        </div>
+        <span id="span2">
+            This is .span outside the div but inside the paragraph
+        </span>
+    </p>
+    <br>
+    <div id="div2" style="color: #1a312e;">
+        This is a div elment with green text.
+    </div>
+    <a href="#" class="top-link class1 class2">Click to Registration</a>
+    <a href="#" class="top-link class1">Click to Singn In.</a>
+    <a href="#" class="top-link class1">Click to Singn Up.</a>
+    <a href="#" class="menu-link ">Contact Us.</a>
+</body>
+</html>
